@@ -1,4 +1,3 @@
-
 # EV Charging Station Locator
 
 ### Introduction
@@ -45,3 +44,6 @@ The project includes the following npm scripts defined in the package.json file:
 - npm run predeploy: This script is automatically executed before deploying the application to GitHub Pages. It runs the npm run build command to prepare the application for deployment.
 
 - npm run deploy: This script is used to deploy the application to GitHub Pages using gh-pages. It will deploy the built application to the gh-pages branch of the repository, making it accessible through the provided URL.
+
+# EV_stations-master-main
+
